@@ -1,0 +1,133 @@
+/* --- Định nghĩa biến màu sắc & Cài đặt chung --- */
+:root {
+    --primary-color: #0076a3;
+    --primary-light: #9ee2f8;
+    --primary-dark: #005678;
+    --bg-body: #f4fbfd;
+    --text-color: #333;
+}
+
+body {
+    background-color: var(--bg-body);
+    color: var(--text-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.text-primary-dark {
+    color: var(--primary-dark);
+}
+
+/* --- Header / Navigation Custom --- */
+.custom-header {
+    background-color: var(--primary-light);
+}
+
+.nav-links .nav-link {
+    color: var(--primary-dark);
+    transition: color 0.3s;
+}
+
+.nav-links .nav-link:hover {
+    color: #002d40;
+}
+
+.btn-login {
+    background: transparent;
+}
+
+.btn-register {
+    background-color: #fff;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+.btn-register:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+/* --- Hero Banner & Thanh Tìm kiếm --- */
+.hero-section {
+    background: linear-gradient(135deg, #0099cc 0%, #005b82 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.bg-white-95 {
+    background-color: rgba(255, 255, 255, 0.95);
+}
+
+.btn-search {
+    background-color: var(--primary-color);
+    transition: background-color 0.2s;
+}
+
+.btn-search:hover {
+    background-color: var(--primary-dark);
+}
+
+/* --- Vùng Quảng cáo --- */
+.promo-box {
+    background: linear-gradient(90deg, #ffe0b2, #ffcc80);
+    color: #e65100;
+    min-height: 120px;
+}
+
+/* --- Tùy biến Thẻ Card (Việc làm) --- */
+.custom-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.custom-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1) !important;
+}
+
+.custom-card-img {
+    min-height: 150px;
+}
+
+.bg-light-blue { background-color: #d2f1fc; }
+.bg-light-green { background-color: #e1f7dd; }
+.bg-light-red { background-color: #ffebee; }
+
+.section-title {
+    color: var(--primary-color);
+}
+
+/* --- Danh mục Ngành nghề nổi bật --- */
+.category-card {
+    background: linear-gradient(to bottom, #7dd3fc, #e0f2fe);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.category-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1) !important;
+}
+
+.category-card i {
+    font-size: 36px;
+    color: #0284c7;
+}
+
+/* --- Logo Nhà tuyển dụng --- */
+.employer-logo {
+    font-size: 18px;
+    color: #aaa;
+    border: 1px dashed #ddd;
+    min-width: 110px;
+}
+
+.logo-bidv { color: #006633; border-color: #006633; }
+.logo-vnpt { color: #0066cc; border-color: #0066cc; }
+.logo-viettel { color: #ee0000; border-color: #ee0000; }
+.logo-fpt { color: #f26f21; border-color: #f26f21; }
+.logo-grab { color: #00b14f; border-color: #00b14f; }
+
+/* --- Footer Custom --- */
+.footer {
+    background-color: #00aeef;
+}

@@ -1,0 +1,403 @@
+/* ==========================================================================
+   HP JOB - HỆ THỐNG CSS TỔNG HỢP (TỐI ƯU HÓA)
+   ========================================================================== */
+
+/* --- 1. BIẾN MÀU SẮC & CÀI ĐẶT CHUNG --- */
+:root {
+    --primary-cyan: #21ccff;
+    --primary-dark: #1b4b72;
+    --bg-cream: #fcf6e8;
+    --footer-bg: #26c6da;
+    --text-dark: #333333;
+}
+
+body {
+    background-color: #ffffff;
+    color: var(--text-dark);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+a { text-decoration: none; }
+.fs-7 { font-size: 0.85rem; }
+.cursor-pointer { cursor: pointer; }
+
+/* --- 2. HEADER & FOOTER (DÙNG CHUNG MỌI TRANG) --- */
+.top-slogan-bar {
+    background-color: #cbf9f0;
+    border-bottom: 1px solid #bce8f1;
+}
+.brand-logo { font-style: italic; color: var(--primary-dark); }
+.btn-top-auth {
+    background-color: #ffffff;
+    color: #000000;
+    font-size: 0.85rem;
+    padding: 4px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.main-navigation { background-color: #8bf0ff; }
+.nav-item-link {
+    color: #000000;
+    font-size: 1.25rem;
+    transition: all 0.2s;
+}
+.nav-item-link:hover, .nav-item-link.active {
+    text-shadow: 0px 1px 2px rgba(0,0,0,0.2);
+}
+
+.main-footer-section { background-color: var(--footer-bg); }
+.footer-links-list a, .social-icons-footer a { transition: opacity 0.2s; }
+.footer-links-list a:hover, .social-icons-footer a:hover { opacity: 0.7; }
+.bullet-dot { margin-right: 4px; font-weight: bold; }
+
+/* --- 3. HERO BANNER & THANH TÌM KIẾM --- */
+.hero-banner-section {
+    min-height: 320px;
+    background: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=1200') no-repeat center center;
+    background-size: cover;
+}
+
+.blue-diagonal-overlay {
+    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+    background-color: #23bbf6;
+    clip-path: polygon(0 0, 48% 0, 32% 100%, 0% 100%);
+    z-index: 1;
+}
+
+.banner-left-title-custom {
+    font-size: 3.2rem;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    text-shadow: 1px 2px 4px rgba(0,0,0,0.3);
+}
+
+.search-pill-box input::placeholder { color: #a0a0a0; font-style: italic; }
+.separation-line { border-right: 1px solid #ddd; }
+.btn-search-trigger:hover i { color: #23bbf6; }
+
+/* --- 4. CÁC COMPONENT TRANG CHỦ (INDEX) --- */
+.section-main-title {
+    color: #00a2e8;
+    font-size: 1.75rem;
+    letter-spacing: -0.5px;
+}
+
+/* Hiệu ứng chung cho các thẻ Grid */
+.job-card-img-box, .custom-card-img, .industry-card-box, .employer-logo-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Việc làm hấp dẫn & Mục tiêu */
+.job-card-img-box { aspect-ratio: 1.05 / 1; background-color: #eaeaea; }
+.custom-card-img { aspect-ratio: 4 / 3; object-fit: cover; }
+.job-item-card:hover .job-card-img-box, .custom-card:hover .custom-card-img {
+    transform: scale(1.02);
+}
+.bg-gray-placeholder { background-color: #d9d9d9 !important; }
+
+/* Ngành nghề nổi bật */
+.industry-card-box {
+    aspect-ratio: 1 / 1;
+    background: linear-gradient(135deg, #44dbff 0%, #a2f2ff 100%);
+}
+.industry-item-card:hover .industry-card-box {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(68, 219, 255, 0.35) !important;
+}
+.industry-card-box i { font-size: 3.5rem; }
+
+/* Nhà tuyển dụng nổi bật */
+.featured-employers-section { background: linear-gradient(to bottom, #ffffff 0%, #e1fbf7 100%); }
+.employer-logo-card { aspect-ratio: 1.1 / 1; border: 1px solid #99e1d9; cursor: pointer; }
+.employer-logo-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(153, 225, 217, 0.4) !important;
+}
+
+/* Carousel Banner */
+.anime-promo-banner { aspect-ratio: 12 / 3.4; background-color: #eaeaea; }
+.bg-dark-overlay { background-color: rgba(0, 0, 0, 0.45); padding: 10px 20px; }
+
+/* --- 5. AUTHENTICATION (ĐĂNG NHẬP / ĐĂNG KÝ) --- */
+.login-page-bg { background-color: var(--bg-cream); }
+.login-card-container { width: 100%; max-width: 460px; background-color: var(--primary-cyan); }
+.login-input-group .form-control {
+    background-color: #ffffff;
+    border: none;
+    font-size: 1.1rem;
+    height: 45px;
+}
+.login-input-group .rounded-pill { border-radius: 50px !important; }
+.btn-login-submit {
+    background-color: #bafff0;
+    font-size: 1.8rem !important;
+    border: 1px solid #7cd9c5;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: opacity 0.2s ease;
+}
+.btn-login-submit:hover { opacity: 0.9; }
+
+/* --- 6. TRANG CÔNG VIỆC & THÊM TIN (JOB) --- */
+.user-logged-info { font-family: monospace; letter-spacing: -0.3px; }
+
+/* Nút tác vụ (Lọc, Thêm tin...) */
+.btn-action-tool {
+    background: linear-gradient(to bottom, #7ce5ff 0%, #bbf6ff 100%);
+    border: 1px solid #7cd1e6;
+    border-radius: 8px;
+    font-size: 1.15rem;
+    box-shadow: 0 4px 8px rgba(68, 219, 255, 0.25);
+    transition: all 0.2s;
+}
+.btn-action-tool:hover, .btn-action-tool.active {
+    background: #0091ea !important; color: #fff !important; transform: translateY(-2px);
+}
+
+/* Danh sách Job */
+.job-strip-item { background-color: #cbf9f0; border: 1.5px solid #a3e2d5; transition: 0.2s ease; }
+.job-strip-img { aspect-ratio: 1.15 / 1; }
+.btn-action-sub { font-size: 0.8rem; border-radius: 6px; padding: 3px 12px; border: none; color: #fff; }
+
+/* Form Add Job */
+.add-job-form-container {
+    max-width: 900px;
+    background: linear-gradient(to bottom, #a0c4ff 0%, #ffffff 100%);
+    border: 1px solid #b4d2ff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+.image-upload-placeholder { width: 220px; height: 220px; background-color: #d9d9d9; }
+.custom-form-input { background-color: #f1fbfc; border: 1px solid #cbeff8; height: 48px; }
+.btn-pill-blue { background: linear-gradient(to right, #26c6da, #64b5f6); border-radius: 50px; color: #000; padding: 10px; }
+.description-textarea-box { border: 1.5px solid #21ccff; min-height: 250px; background-color: #fff; }
+.btn-final-draft { background-color: #0d47a1; color: #fff; border-radius: 50px; padding: 6px 30px; border: none; }
+.btn-final-post { background-color: #ff7043; color: #fff; border-radius: 50px; padding: 6px 30px; border: none; }
+
+/* --- 7. TRANG TẠO CV --- */
+.max-cv-width { max-width: 1000px; }
+.btn-cv-tag {
+    background: linear-gradient(to bottom, #7ce5ff 0%, #bbf6ff 100%);
+    border: 1px solid #7cd1e6;
+    padding: 4px 20px;
+}
+.btn-cv-tag.active { background: #0091ea !important; color: #ffffff !important; }
+
+.cv-thumb-box {
+    aspect-ratio: 1 / 1.414; /* Tỷ lệ khổ giấy A4 */
+    transition: transform 0.3s ease;
+}
+.cv-preview-card:hover .cv-thumb-box { transform: translateY(-5px); }
+
+/* Viền phát sáng */
+.border-glow-cyan { border: 4px solid #3effda; box-shadow: 0 0 15px rgba(62, 255, 218, 0.35); }
+.border-glow-purple { border: 4px solid #cc76ff; box-shadow: 0 0 15px rgba(204, 118, 255, 0.35); }
+.border-glow-gold { border: 4px solid #ffd700; box-shadow: 0 0 20px rgba(255, 215, 0, 0.4); }
+
+.cv-guide-container { background: linear-gradient(to bottom, #7de3fc 0%, #bbf7ff 100%); border: 1px solid #7cd1e6; }
+.luxury-cv-section { background: linear-gradient(to bottom, #757575 0%, #212121 100%); }
+.cv-definition-block { background-color: #2b2b2b; padding: 35px; border-radius: 12px; border: 1px solid #444; color: #ffd700; }
+
+/* --- 8. TRANG TIỆN ÍCH (CẨM NANG) --- */
+.utility-strip-item {
+    background: linear-gradient(to right, #ffffff 0%, #d8f8ff 100%);
+    border: 1px solid #bcebf5;
+    transition: transform 0.2s ease;
+}
+.utility-strip-item:hover { transform: translateX(4px); }
+.utility-img-box { aspect-ratio: 1.2 / 1; max-height: 140px; }
+
+
+/* --- 9. TƯƠNG THÍCH RESPONSIVE (MOBILE & TABLET) --- */
+@media (max-width: 767.98px) {
+    .banner-left-title-custom { font-size: 2.2rem; margin-top: 20px; }
+    .separation-line { border-right: none; border-bottom: 1px solid #ddd; }
+    .blue-diagonal-overlay { clip-path: none; }
+    
+    .industry-card-box i { font-size: 2.5rem; }
+    .employer-logo-card { aspect-ratio: 4 / 3; padding: 10px !important; }
+    
+    .job-strip-body h5 { font-size: 0.9rem; }
+    .btn-action-sub { font-size: 0.7rem; padding: 2px 6px; }
+}
+
+/* Đoạn text mô tả của trang Tiện Ích */
+.utility-desc-text {
+    font-size: 1.1rem; /* Tăng chữ to lên */
+    line-height: 1.6;  /* Tăng khoảng cách giữa các dòng để dễ đọc hơn */
+    color: #444444 !important;
+}
+
+/* Danh sách Job (Cập nhật theo thiết kế mới) */
+.job-strip-item { 
+    background-color: #d8f5f9; /* Đổi sang màu nền xanh nhạt giống ảnh mới */
+    border: 1px solid #14805e; /* Thêm viền xanh lá đậm bao quanh toàn bộ khung */
+    transition: 0.2s ease; 
+    border-radius: 4px; /* Bo góc rất nhẹ */
+}
+.job-strip-item:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transform: translateY(-2px);
+}
+.job-strip-img { 
+    aspect-ratio: 1.15 / 1; 
+}
+/* Thêm viền phải cho ảnh để phân cách với khối chữ như trong thiết kế */
+.job-strip-img img {
+    border-right: 1px solid #14805e; 
+}
+
+/* Các đoạn text bên trong khối job */
+.job-strip-content h5 {
+    font-size: 1.05rem; /* Cỡ chữ tiêu đề công việc */
+    line-height: 1.4;
+    color: #111;
+}
+.job-strip-content p.text-secondary {
+    color: #333 !important; /* Chữ tên công ty đậm màu hơn một chút */
+    font-size: 1rem;
+}
+
+/* Nút tác vụ Xem thêm & Ứng tuyển */
+.btn-action-sub { 
+    font-size: 0.8rem; 
+    border-radius: 6px; 
+    padding: 4px 14px; 
+    border: none; 
+    color: #fff; 
+}
+.btn-blue-sm { background-color: #0088cc; }
+.btn-blue-sm:hover { background-color: #006699; color: #fff; }
+.btn-orange-sm { background-color: #ff6b4a; }
+.btn-orange-sm:hover { background-color: #e65c3c; color: #fff; }
+
+/* --- 5. AUTHENTICATION (GIAO DIỆN RETRO MÀU KEM & XANH THEO ẢNH) --- */
+
+/* Nền tổng thể màu vàng kem nhạt */
+.login-retro-bg { 
+    background-color: #fdfaf0; 
+}
+
+/* Khối Header (Logo + Slogan) nền xanh ngọc */
+.login-retro-header {
+    background-color: #b2f5ea; 
+    border-radius: 6px; /* Bo góc cực nhẹ */
+    width: 100%;
+    max-width: 600px; /* Rộng hơn form bên dưới một chút */
+    /* Đường kẻ ngăn cách giữa Logo và Slogan trên giao diện PC */
+}
+
+@media (min-width: 768px) {
+    .border-end-md {
+        border-right: 2px solid #333 !important;
+    }
+}
+
+/* Khung form màu xanh biển đậm */
+.login-retro-card { 
+    background-color: #38bdf8; 
+    border-radius: 8px; 
+    width: 100%;
+    max-width: 400px; /* Khung form nhỏ gọn vuông vắn */
+}
+
+/* Định dạng ô input: Nền trắng, viền mỏng trong suốt, hơi bo góc */
+.login-retro-input .form-control {
+    background-color: #ffffff; 
+    border: 1px solid rgba(0,0,0,0.1); 
+    border-radius: 6px;
+    font-size: 1.1rem;
+    height: 50px;
+    color: #333;
+}
+
+/* Chữ mờ bên trong ô (Placeholder) - Đã làm mờ giống ảnh */
+.login-retro-input .form-control::placeholder {
+    color: #b0b0b0;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+/* Khi người dùng click vào ô input */
+.login-retro-input .form-control:focus {
+    background-color: #ffffff;
+    border-color: #fff;
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.4);
+}
+
+/* Nút Submit (Đăng nhập) nền xanh ngọc, viền đen mỏng */
+.btn-retro-submit {
+    background-color: #b2f5ea; 
+    border: 1px solid #333; /* Viền đen bao quanh nút giống ảnh */
+    border-radius: 6px;
+    height: 55px;
+    font-size: 1.6rem;
+    transition: all 0.2s ease;
+}
+
+.btn-retro-submit:hover {
+    background-color: #81e6d9; 
+    transform: translateY(-2px);
+}
+
+/* Link điều hướng dưới cùng */
+.retro-bottom-link {
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+.retro-bottom-link:hover {
+    text-decoration: underline !important;
+    opacity: 1;
+}
+
+/* Nút Submit (Đăng nhập / Đăng ký) */
+.btn-retro-submit {
+    background-color: #b2f5ea; 
+    border: none; /* Xóa viền đen để nút trông mượt hơn */
+    border-radius: 6px;
+    height: 55px;
+    font-size: 1.6rem;
+    transition: all 0.2s ease;
+}
+
+/* Khung form màu xanh biển đậm */
+.login-retro-card { 
+    background-color: #38bdf8; 
+    border-radius: 8px; 
+    width: 100%;
+    max-width: 600px; /* <--- Đã tăng từ 400px lên 500px để khung to ra */
+}
+
+/* Nới rộng khung form cho riêng trang Đăng Ký Nhà Tuyển Dụng */
+.login-retro-card.employer-card {
+    max-width: 850px; 
+}
+
+/* Màu chữ vàng sang trọng cho tiêu đề CV/Mẫu */
+.text-luxury-gold {
+    color: #D4AF37 !important; /* Màu vàng ánh kim (Metallic Gold) cực kỳ sang trọng */
+    font-weight: bold; /* In đậm chữ */
+    letter-spacing: 0.5px; /* Tăng khoảng cách chữ một chút cho thanh thoát */
+    text-shadow: 0px 2px 4px rgba(212, 175, 55, 0.3); /* Đổ bóng vàng nhẹ tạo độ rực */
+}
+
+/* Hiệu ứng khi rê chuột vào chữ sẽ sáng chói hơn (tùy chọn) */
+.text-luxury-gold:hover {
+    color: #FFD700 !important; /* Chuyển sang vàng chói (Bright Gold) */
+    text-shadow: 0px 0px 8px rgba(255, 215, 0, 0.6);
+    transition: all 0.3s ease;
+}
+
+/* Đảm bảo khung bao quanh logo luôn cân đối */
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px; /* Bo góc nhẹ cho khung logo */
+    transition: all 0.3s ease;
+}
+
+/* Hiệu ứng nhẹ khi rê chuột vào logo */
+.logo-wrapper:hover {
+    transform: scale(1.05);
+}
